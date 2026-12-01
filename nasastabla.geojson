@@ -11134,6 +11134,804 @@
         "description": "Akcija zalivanja:\n - Voda ili kisa: 11/29/2026\n - Prijavljeno kao omiljeno: 0\n - Broj zalivanja u 7 dana: 5\n - Ukupan broj zalivanja: 0\n\nOsnovne informacije:\n - Vrsta: \n - Stanje: Suvo\n - Debljina (cm): 10\n - Najbliza adresa: Dr Agostina Neta 56\n - Posadjeno: 01/01/2020\n - Azurirano: 08/03/2026"
       },
       "id": 586
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          20.421378,
+          44.819048
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "_umap_options": {
+          "color": "rgb(56, 154, 56)",
+          "iconClass": "Circle"
+        },
+        "name": "587",
+        "description": "Akcija zalivanja:\n - Voda ili kisa: 11/29/2026\n - Prijavljeno kao omiljeno: 0\n - Broj zalivanja u 7 dana: 5\n - Ukupan broj zalivanja: 0\n\nOsnovne informacije:\n - Vrsta: sibirski brest\n - Stanje: Ok\n - Debljina (cm): \n - Najbliza adresa: Bulevar Mihaila Pupina 127\n - Posadjeno: 11/27/2026\n - Azurirano: 12/01/2026"
+      },
+      "id": 587
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          20.421457,
+          44.819013
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "_umap_options": {
+          "color": "rgb(56, 154, 56)",
+          "iconClass": "Circle"
+        },
+        "name": "588",
+        "description": "Akcija zalivanja:\n - Voda ili kisa: 11/29/2026\n - Prijavljeno kao omiljeno: 0\n - Broj zalivanja u 7 dana: 5\n - Ukupan broj zalivanja: 0\n\nOsnovne informacije:\n - Vrsta: sibirski brest\n - Stanje: Ok\n - Debljina (cm): \n - Najbliza adresa: Bulevar Mihaila Pupina\n - Posadjeno: 11/27/2026\n - Azurirano: 12/01/2026"
+      },
+      "id": 588
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          20.421573,
+          44.818962
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "_umap_options": {
+          "color": "rgb(56, 154, 56)",
+          "iconClass": "Circle"
+        },
+        "name": "589",
+        "description": "Akcija zalivanja:\n - Voda ili kisa: 11/29/2026\n - Prijavljeno kao omiljeno: 0\n - Broj zalivanja u 7 dana: 5\n - Ukupan broj zalivanja: 0\n\nOsnovne informacije:\n - Vrsta: sibirski brest\n - Stanje: Ok\n - Debljina (cm): \n - Najbliza adresa: Bulevar Mihaila Pupina 125\n - Posadjeno: 11/27/2026\n - Azurirano: 12/01/2026"
+      },
+      "id": 589
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          20.421598,
+          44.818669
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "_umap_options": {
+          "color": "rgb(56, 154, 56)",
+          "iconClass": "Circle"
+        },
+        "name": "590",
+        "description": "Akcija zalivanja:\n - Voda ili kisa: 11/29/2026\n - Prijavljeno kao omiljeno: 0\n - Broj zalivanja u 7 dana: 5\n - Ukupan broj zalivanja: 0\n\nOsnovne informacije:\n - Vrsta: crni bor\n - Stanje: Ok\n - Debljina (cm): \n - Najbliza adresa: Spanskih boraca 2\n - Posadjeno: 11/29/2026\n - Azurirano: 12/01/2026"
+      },
+      "id": 590
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          20.421623,
+          44.818703
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "_umap_options": {
+          "color": "rgb(56, 154, 56)",
+          "iconClass": "Circle"
+        },
+        "name": "591",
+        "description": "Akcija zalivanja:\n - Voda ili kisa: 11/29/2026\n - Prijavljeno kao omiljeno: 0\n - Broj zalivanja u 7 dana: 5\n - Ukupan broj zalivanja: 0\n\nOsnovne informacije:\n - Vrsta: crni bor\n - Stanje: Ok\n - Debljina (cm): \n - Najbliza adresa: Spanskih boraca 2\n - Posadjeno: 11/29/2026\n - Azurirano: 12/01/2026"
+      },
+      "id": 591
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          20.421646,
+          44.818737
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "_umap_options": {
+          "color": "rgb(56, 154, 56)",
+          "iconClass": "Circle"
+        },
+        "name": "592",
+        "description": "Akcija zalivanja:\n - Voda ili kisa: 11/29/2026\n - Prijavljeno kao omiljeno: 0\n - Broj zalivanja u 7 dana: 5\n - Ukupan broj zalivanja: 0\n\nOsnovne informacije:\n - Vrsta: crni bor\n - Stanje: Ok\n - Debljina (cm): \n - Najbliza adresa: Spanskih boraca 2\n - Posadjeno: 11/29/2026\n - Azurirano: 12/01/2026"
+      },
+      "id": 592
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          20.421323,
+          44.818656
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "_umap_options": {
+          "color": "rgb(56, 154, 56)",
+          "iconClass": "Circle"
+        },
+        "name": "593",
+        "description": "Akcija zalivanja:\n - Voda ili kisa: 11/29/2026\n - Prijavljeno kao omiljeno: 0\n - Broj zalivanja u 7 dana: 5\n - Ukupan broj zalivanja: 0\n\nOsnovne informacije:\n - Vrsta: katalpa\n - Stanje: Ok\n - Debljina (cm): \n - Najbliza adresa: Spanskih boraca 2\n - Posadjeno: 11/29/2026\n - Azurirano: 12/01/2026"
+      },
+      "id": 593
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          20.421459,
+          44.818695
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "_umap_options": {
+          "color": "rgb(56, 154, 56)",
+          "iconClass": "Circle"
+        },
+        "name": "594",
+        "description": "Akcija zalivanja:\n - Voda ili kisa: 11/29/2026\n - Prijavljeno kao omiljeno: 0\n - Broj zalivanja u 7 dana: 5\n - Ukupan broj zalivanja: 0\n\nOsnovne informacije:\n - Vrsta: katalpa\n - Stanje: Ok\n - Debljina (cm): \n - Najbliza adresa: Spanskih boraca 2\n - Posadjeno: 11/29/2026\n - Azurirano: 12/01/2026"
+      },
+      "id": 594
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          20.421309,
+          44.818729
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "_umap_options": {
+          "color": "rgb(56, 154, 56)",
+          "iconClass": "Circle"
+        },
+        "name": "595",
+        "description": "Akcija zalivanja:\n - Voda ili kisa: 11/29/2026\n - Prijavljeno kao omiljeno: 0\n - Broj zalivanja u 7 dana: 5\n - Ukupan broj zalivanja: 0\n\nOsnovne informacije:\n - Vrsta: koprivic\n - Stanje: Ok\n - Debljina (cm): \n - Najbliza adresa: Spanskih boraca 2\n - Posadjeno: 11/27/2026\n - Azurirano: 12/01/2026"
+      },
+      "id": 595
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          20.421457,
+          44.818749
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "_umap_options": {
+          "color": "rgb(56, 154, 56)",
+          "iconClass": "Circle"
+        },
+        "name": "596",
+        "description": "Akcija zalivanja:\n - Voda ili kisa: 11/29/2026\n - Prijavljeno kao omiljeno: 0\n - Broj zalivanja u 7 dana: 5\n - Ukupan broj zalivanja: 0\n\nOsnovne informacije:\n - Vrsta: koprivic\n - Stanje: Ok\n - Debljina (cm): \n - Najbliza adresa: Spanskih boraca 2\n - Posadjeno: 11/27/2026\n - Azurirano: 12/01/2026"
+      },
+      "id": 596
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          20.421582,
+          44.818763
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "_umap_options": {
+          "color": "rgb(56, 154, 56)",
+          "iconClass": "Circle"
+        },
+        "name": "597",
+        "description": "Akcija zalivanja:\n - Voda ili kisa: 11/29/2026\n - Prijavljeno kao omiljeno: 0\n - Broj zalivanja u 7 dana: 5\n - Ukupan broj zalivanja: 0\n\nOsnovne informacije:\n - Vrsta: koprivic\n - Stanje: Ok\n - Debljina (cm): \n - Najbliza adresa: Spanskih boraca 2\n - Posadjeno: 11/27/2026\n - Azurirano: 12/01/2026"
+      },
+      "id": 597
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          20.421295,
+          44.81878
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "_umap_options": {
+          "color": "rgb(56, 154, 56)",
+          "iconClass": "Circle"
+        },
+        "name": "598",
+        "description": "Akcija zalivanja:\n - Voda ili kisa: 11/29/2026\n - Prijavljeno kao omiljeno: 0\n - Broj zalivanja u 7 dana: 5\n - Ukupan broj zalivanja: 0\n\nOsnovne informacije:\n - Vrsta: koprivic\n - Stanje: Ok\n - Debljina (cm): \n - Najbliza adresa: Spanskih boraca 2\n - Posadjeno: 11/27/2026\n - Azurirano: 12/01/2026"
+      },
+      "id": 598
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          20.421443,
+          44.8188
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "_umap_options": {
+          "color": "rgb(56, 154, 56)",
+          "iconClass": "Circle"
+        },
+        "name": "599",
+        "description": "Akcija zalivanja:\n - Voda ili kisa: 11/29/2026\n - Prijavljeno kao omiljeno: 0\n - Broj zalivanja u 7 dana: 5\n - Ukupan broj zalivanja: 0\n\nOsnovne informacije:\n - Vrsta: koprivic\n - Stanje: Ok\n - Debljina (cm): \n - Najbliza adresa: Spanskih boraca 2\n - Posadjeno: 11/27/2026\n - Azurirano: 12/01/2026"
+      },
+      "id": 599
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          20.421568,
+          44.818813
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "_umap_options": {
+          "color": "rgb(56, 154, 56)",
+          "iconClass": "Circle"
+        },
+        "name": "600",
+        "description": "Akcija zalivanja:\n - Voda ili kisa: 11/29/2026\n - Prijavljeno kao omiljeno: 0\n - Broj zalivanja u 7 dana: 5\n - Ukupan broj zalivanja: 0\n\nOsnovne informacije:\n - Vrsta: koprivic\n - Stanje: Ok\n - Debljina (cm): \n - Najbliza adresa: Spanskih boraca 2\n - Posadjeno: 11/27/2026\n - Azurirano: 12/01/2026"
+      },
+      "id": 600
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          20.421174,
+          44.818903
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "_umap_options": {
+          "color": "rgb(56, 154, 56)",
+          "iconClass": "Circle"
+        },
+        "name": "601",
+        "description": "Akcija zalivanja:\n - Voda ili kisa: 11/29/2026\n - Prijavljeno kao omiljeno: 0\n - Broj zalivanja u 7 dana: 5\n - Ukupan broj zalivanja: 0\n\nOsnovne informacije:\n - Vrsta: jablan\n - Stanje: Ok\n - Debljina (cm): \n - Najbliza adresa: Bulevar Mihaila Pupina 127\n - Posadjeno: 11/29/2026\n - Azurirano: 12/01/2026"
+      },
+      "id": 601
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          20.421118,
+          44.818927
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "_umap_options": {
+          "color": "rgb(56, 154, 56)",
+          "iconClass": "Circle"
+        },
+        "name": "602",
+        "description": "Akcija zalivanja:\n - Voda ili kisa: 11/29/2026\n - Prijavljeno kao omiljeno: 0\n - Broj zalivanja u 7 dana: 5\n - Ukupan broj zalivanja: 0\n\nOsnovne informacije:\n - Vrsta: jablan\n - Stanje: Ok\n - Debljina (cm): \n - Najbliza adresa: Bulevar Mihaila Pupina 127\n - Posadjeno: 11/29/2026\n - Azurirano: 12/01/2026"
+      },
+      "id": 602
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          20.420871,
+          44.818838
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "_umap_options": {
+          "color": "rgb(56, 154, 56)",
+          "iconClass": "Circle"
+        },
+        "name": "603",
+        "description": "Akcija zalivanja:\n - Voda ili kisa: 11/29/2026\n - Prijavljeno kao omiljeno: 0\n - Broj zalivanja u 7 dana: 5\n - Ukupan broj zalivanja: 0\n\nOsnovne informacije:\n - Vrsta: platan\n - Stanje: Ok\n - Debljina (cm): \n - Najbliza adresa: Aleksandra Tijanica 6\n - Posadjeno: 11/27/2026\n - Azurirano: 12/01/2026"
+      },
+      "id": 603
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          20.421012,
+          44.818849
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "_umap_options": {
+          "color": "rgb(56, 154, 56)",
+          "iconClass": "Circle"
+        },
+        "name": "604",
+        "description": "Akcija zalivanja:\n - Voda ili kisa: 11/29/2026\n - Prijavljeno kao omiljeno: 0\n - Broj zalivanja u 7 dana: 5\n - Ukupan broj zalivanja: 0\n\nOsnovne informacije:\n - Vrsta: platan\n - Stanje: Ok\n - Debljina (cm): \n - Najbliza adresa: Aleksandra Tijanica 6\n - Posadjeno: 11/27/2026\n - Azurirano: 12/01/2026"
+      },
+      "id": 604
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          20.420805,
+          44.818756
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "_umap_options": {
+          "color": "rgb(56, 154, 56)",
+          "iconClass": "Circle"
+        },
+        "name": "605",
+        "description": "Akcija zalivanja:\n - Voda ili kisa: 11/29/2026\n - Prijavljeno kao omiljeno: 0\n - Broj zalivanja u 7 dana: 5\n - Ukupan broj zalivanja: 0\n\nOsnovne informacije:\n - Vrsta: platan\n - Stanje: Ok\n - Debljina (cm): \n - Najbliza adresa: Aleksandra Tijanica 6\n - Posadjeno: 11/27/2026\n - Azurirano: 12/01/2026"
+      },
+      "id": 605
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          20.42096,
+          44.81878
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "_umap_options": {
+          "color": "rgb(56, 154, 56)",
+          "iconClass": "Circle"
+        },
+        "name": "606",
+        "description": "Akcija zalivanja:\n - Voda ili kisa: 11/29/2026\n - Prijavljeno kao omiljeno: 0\n - Broj zalivanja u 7 dana: 5\n - Ukupan broj zalivanja: 0\n\nOsnovne informacije:\n - Vrsta: platan\n - Stanje: Ok\n - Debljina (cm): \n - Najbliza adresa: Aleksandra Tijanica 6\n - Posadjeno: 11/27/2026\n - Azurirano: 12/01/2026"
+      },
+      "id": 606
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          20.421108,
+          44.818801
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "_umap_options": {
+          "color": "rgb(56, 154, 56)",
+          "iconClass": "Circle"
+        },
+        "name": "607",
+        "description": "Akcija zalivanja:\n - Voda ili kisa: 11/29/2026\n - Prijavljeno kao omiljeno: 0\n - Broj zalivanja u 7 dana: 5\n - Ukupan broj zalivanja: 0\n\nOsnovne informacije:\n - Vrsta: platan\n - Stanje: Ok\n - Debljina (cm): \n - Najbliza adresa: Aleksandra Tijanica 6\n - Posadjeno: 11/27/2026\n - Azurirano: 12/01/2026"
+      },
+      "id": 607
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          20.421054,
+          44.818367
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "_umap_options": {
+          "color": "rgb(56, 154, 56)",
+          "iconClass": "Circle"
+        },
+        "name": "608",
+        "description": "Akcija zalivanja:\n - Voda ili kisa: 11/29/2026\n - Prijavljeno kao omiljeno: 0\n - Broj zalivanja u 7 dana: 5\n - Ukupan broj zalivanja: 0\n\nOsnovne informacije:\n - Vrsta: srebrnolisni javor\n - Stanje: Ok\n - Debljina (cm): \n - Najbliza adresa: Aleksandra Tijanica 6\n - Posadjeno: 11/29/2026\n - Azurirano: 12/01/2026"
+      },
+      "id": 608
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          20.421001,
+          44.818386
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "_umap_options": {
+          "color": "rgb(56, 154, 56)",
+          "iconClass": "Circle"
+        },
+        "name": "609",
+        "description": "Akcija zalivanja:\n - Voda ili kisa: 11/29/2026\n - Prijavljeno kao omiljeno: 0\n - Broj zalivanja u 7 dana: 5\n - Ukupan broj zalivanja: 0\n\nOsnovne informacije:\n - Vrsta: srebrnolisni javor\n - Stanje: Ok\n - Debljina (cm): \n - Najbliza adresa: Aleksandra Tijanica 6\n - Posadjeno: 11/29/2026\n - Azurirano: 12/01/2026"
+      },
+      "id": 609
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          20.420938,
+          44.818416
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "_umap_options": {
+          "color": "rgb(56, 154, 56)",
+          "iconClass": "Circle"
+        },
+        "name": "610",
+        "description": "Akcija zalivanja:\n - Voda ili kisa: 11/29/2026\n - Prijavljeno kao omiljeno: 0\n - Broj zalivanja u 7 dana: 5\n - Ukupan broj zalivanja: 0\n\nOsnovne informacije:\n - Vrsta: srebrnolisni javor\n - Stanje: Ok\n - Debljina (cm): \n - Najbliza adresa: Aleksandra Tijanica 6\n - Posadjeno: 11/29/2026\n - Azurirano: 12/01/2026"
+      },
+      "id": 610
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          20.422049,
+          44.817724
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "_umap_options": {
+          "color": "rgb(56, 154, 56)",
+          "iconClass": "Circle"
+        },
+        "name": "611",
+        "description": "Akcija zalivanja:\n - Voda ili kisa: 11/29/2026\n - Prijavljeno kao omiljeno: 0\n - Broj zalivanja u 7 dana: 5\n - Ukupan broj zalivanja: 0\n\nOsnovne informacije:\n - Vrsta: Kelreuterija\n - Stanje: Ok\n - Debljina (cm): \n - Najbliza adresa: Spanskih boraca 8\n - Posadjeno: 11/29/2026\n - Azurirano: 12/01/2026"
+      },
+      "id": 611
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          20.422099,
+          44.817889
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "_umap_options": {
+          "color": "rgb(56, 154, 56)",
+          "iconClass": "Circle"
+        },
+        "name": "612",
+        "description": "Akcija zalivanja:\n - Voda ili kisa: 11/29/2026\n - Prijavljeno kao omiljeno: 0\n - Broj zalivanja u 7 dana: 5\n - Ukupan broj zalivanja: 0\n\nOsnovne informacije:\n - Vrsta: Kelreuterija\n - Stanje: Ok\n - Debljina (cm): \n - Najbliza adresa: Spanskih boraca 8\n - Posadjeno: 11/29/2026\n - Azurirano: 12/01/2026"
+      },
+      "id": 612
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          20.420969,
+          44.818312
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "_umap_options": {
+          "color": "rgb(56, 154, 56)",
+          "iconClass": "Circle"
+        },
+        "name": "613",
+        "description": "Akcija zalivanja:\n - Voda ili kisa: 11/29/2026\n - Prijavljeno kao omiljeno: 0\n - Broj zalivanja u 7 dana: 5\n - Ukupan broj zalivanja: 0\n\nOsnovne informacije:\n - Vrsta: sibirski hibiskus\n - Stanje: Ok\n - Debljina (cm): \n - Najbliza adresa: Aleksandra Tijanica 6\n - Posadjeno: 11/29/2026\n - Azurirano: 12/01/2026"
+      },
+      "id": 613
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          20.421059,
+          44.818143
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "_umap_options": {
+          "color": "rgb(56, 154, 56)",
+          "iconClass": "Circle"
+        },
+        "name": "614",
+        "description": "Akcija zalivanja:\n - Voda ili kisa: 11/29/2026\n - Prijavljeno kao omiljeno: 0\n - Broj zalivanja u 7 dana: 5\n - Ukupan broj zalivanja: 0\n\nOsnovne informacije:\n - Vrsta: sibirski hibiskus\n - Stanje: Ok\n - Debljina (cm): \n - Najbliza adresa: Aleksandra Tijanica 6\n - Posadjeno: 11/29/2026\n - Azurirano: 12/01/2026"
+      },
+      "id": 614
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          20.421959,
+          44.817778
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "_umap_options": {
+          "color": "Blue",
+          "iconClass": "Circle"
+        },
+        "name": "615",
+        "description": "Akcija zalivanja:\n - Voda ili kisa: 11/29/2026\n - Prijavljeno kao omiljeno: 0\n - Broj zalivanja u 7 dana: 5\n - Ukupan broj zalivanja: 0\n\nOsnovne informacije:\n - Vrsta: sirijski hibiskus\n - Stanje: Ok\n - Debljina (cm): 21\n - Najbliza adresa: Spanskih boraca 8\n - Posadjeno: 01/01/1970\n - Azurirano: 12/01/2026"
+      },
+      "id": 615
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          20.421131,
+          44.819073
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "_umap_options": {
+          "color": "Blue",
+          "iconClass": "Circle"
+        },
+        "name": "616",
+        "description": "Akcija zalivanja:\n - Voda ili kisa: 11/29/2026\n - Prijavljeno kao omiljeno: 0\n - Broj zalivanja u 7 dana: 5\n - Ukupan broj zalivanja: 0\n\nOsnovne informacije:\n - Vrsta: \n - Stanje: Ok\n - Debljina (cm): 30\n - Najbliza adresa: Bulevar Mihaila Pupina 129\n - Posadjeno: 01/01/1970\n - Azurirano: 12/01/2026"
+      },
+      "id": 616
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          20.421035,
+          44.819128
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "_umap_options": {
+          "color": "Blue",
+          "iconClass": "Circle"
+        },
+        "name": "617",
+        "description": "Akcija zalivanja:\n - Voda ili kisa: 11/29/2026\n - Prijavljeno kao omiljeno: 0\n - Broj zalivanja u 7 dana: 5\n - Ukupan broj zalivanja: 0\n\nOsnovne informacije:\n - Vrsta: vrba\n - Stanje: Ok\n - Debljina (cm): 50\n - Najbliza adresa: Bulevar Mihaila Pupina 129\n - Posadjeno: 01/01/1970\n - Azurirano: 12/01/2026"
+      },
+      "id": 617
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          20.420935,
+          44.819157
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "_umap_options": {
+          "color": "Blue",
+          "iconClass": "Circle"
+        },
+        "name": "618",
+        "description": "Akcija zalivanja:\n - Voda ili kisa: 11/29/2026\n - Prijavljeno kao omiljeno: 0\n - Broj zalivanja u 7 dana: 5\n - Ukupan broj zalivanja: 0\n\nOsnovne informacije:\n - Vrsta: \n - Stanje: Ok\n - Debljina (cm): 30\n - Najbliza adresa: Bulevar Zorana Djindjica 76\n - Posadjeno: 01/01/1970\n - Azurirano: 12/01/2026"
+      },
+      "id": 618
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          20.420806,
+          44.818991
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "_umap_options": {
+          "color": "Blue",
+          "iconClass": "Circle"
+        },
+        "name": "619",
+        "description": "Akcija zalivanja:\n - Voda ili kisa: 11/29/2026\n - Prijavljeno kao omiljeno: 0\n - Broj zalivanja u 7 dana: 5\n - Ukupan broj zalivanja: 0\n\nOsnovne informacije:\n - Vrsta: sibirski brest\n - Stanje: Ok\n - Debljina (cm): 30\n - Najbliza adresa: Bulevar Zorana Djindjica 76\n - Posadjeno: 11/11/2002\n - Azurirano: 12/01/2026"
+      },
+      "id": 619
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          20.420726,
+          44.819001
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "_umap_options": {
+          "color": "Blue",
+          "iconClass": "Circle"
+        },
+        "name": "620",
+        "description": "Akcija zalivanja:\n - Voda ili kisa: 11/29/2026\n - Prijavljeno kao omiljeno: 0\n - Broj zalivanja u 7 dana: 5\n - Ukupan broj zalivanja: 0\n\nOsnovne informacije:\n - Vrsta: sibirski brest\n - Stanje: Ok\n - Debljina (cm): 40\n - Najbliza adresa: Bulevar Zorana Djindjica 76\n - Posadjeno: 11/11/2002\n - Azurirano: 12/01/2026"
+      },
+      "id": 620
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          20.420657,
+          44.818921
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "_umap_options": {
+          "color": "Blue",
+          "iconClass": "Circle"
+        },
+        "name": "621",
+        "description": "Akcija zalivanja:\n - Voda ili kisa: 11/29/2026\n - Prijavljeno kao omiljeno: 0\n - Broj zalivanja u 7 dana: 5\n - Ukupan broj zalivanja: 0\n\nOsnovne informacije:\n - Vrsta: sibirski brest\n - Stanje: Ok\n - Debljina (cm): 40\n - Najbliza adresa: Bulevar Zorana Djindjica 72\n - Posadjeno: 11/11/2002\n - Azurirano: 12/01/2026"
+      },
+      "id": 621
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          20.420617,
+          44.81887
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "_umap_options": {
+          "color": "Blue",
+          "iconClass": "Circle"
+        },
+        "name": "622",
+        "description": "Akcija zalivanja:\n - Voda ili kisa: 11/29/2026\n - Prijavljeno kao omiljeno: 0\n - Broj zalivanja u 7 dana: 5\n - Ukupan broj zalivanja: 0\n\nOsnovne informacije:\n - Vrsta: sibirski brest\n - Stanje: Ok\n - Debljina (cm): 40\n - Najbliza adresa: Bulevar Zorana Djindjica 72\n - Posadjeno: 11/11/2002\n - Azurirano: 12/01/2026"
+      },
+      "id": 622
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          20.420548,
+          44.81881
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "_umap_options": {
+          "color": "Blue",
+          "iconClass": "Circle"
+        },
+        "name": "623",
+        "description": "Akcija zalivanja:\n - Voda ili kisa: 11/29/2026\n - Prijavljeno kao omiljeno: 0\n - Broj zalivanja u 7 dana: 5\n - Ukupan broj zalivanja: 0\n\nOsnovne informacije:\n - Vrsta: sibirski brest\n - Stanje: Ok\n - Debljina (cm): 40\n - Najbliza adresa: Bulevar Zorana Djindjica 72\n - Posadjeno: 11/11/2002\n - Azurirano: 12/01/2026"
+      },
+      "id": 623
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          20.420506,
+          44.81876
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "_umap_options": {
+          "color": "Blue",
+          "iconClass": "Circle"
+        },
+        "name": "624",
+        "description": "Akcija zalivanja:\n - Voda ili kisa: 11/29/2026\n - Prijavljeno kao omiljeno: 0\n - Broj zalivanja u 7 dana: 5\n - Ukupan broj zalivanja: 0\n\nOsnovne informacije:\n - Vrsta: sibirski brest\n - Stanje: Ok\n - Debljina (cm): 40\n - Najbliza adresa: Bulevar Zorana Djindjica 72\n - Posadjeno: 11/11/2002\n - Azurirano: 12/01/2026"
+      },
+      "id": 624
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          20.420418,
+          44.818669
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "_umap_options": {
+          "color": "Blue",
+          "iconClass": "Circle"
+        },
+        "name": "625",
+        "description": "Akcija zalivanja:\n - Voda ili kisa: 11/29/2026\n - Prijavljeno kao omiljeno: 0\n - Broj zalivanja u 7 dana: 5\n - Ukupan broj zalivanja: 0\n\nOsnovne informacije:\n - Vrsta: sibirski brest\n - Stanje: Ok\n - Debljina (cm): 40\n - Najbliza adresa: Bulevar Zorana Djindjica 72\n - Posadjeno: 11/11/2002\n - Azurirano: 12/01/2026"
+      },
+      "id": 625
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          20.420838,
+          44.818485
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "_umap_options": {
+          "color": "Blue",
+          "iconClass": "Circle"
+        },
+        "name": "626",
+        "description": "Akcija zalivanja:\n - Voda ili kisa: 11/29/2026\n - Prijavljeno kao omiljeno: 0\n - Broj zalivanja u 7 dana: 5\n - Ukupan broj zalivanja: 0\n\nOsnovne informacije:\n - Vrsta: sibirski brest\n - Stanje: Ok\n - Debljina (cm): 40\n - Najbliza adresa: Aleksandra Tijanica 6\n - Posadjeno: 11/11/2002\n - Azurirano: 12/01/2026"
+      },
+      "id": 626
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          20.420768,
+          44.818511
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "_umap_options": {
+          "color": "Blue",
+          "iconClass": "Circle"
+        },
+        "name": "627",
+        "description": "Akcija zalivanja:\n - Voda ili kisa: 11/29/2026\n - Prijavljeno kao omiljeno: 0\n - Broj zalivanja u 7 dana: 5\n - Ukupan broj zalivanja: 0\n\nOsnovne informacije:\n - Vrsta: sibirski brest\n - Stanje: Ok\n - Debljina (cm): 40\n - Najbliza adresa: Aleksandra Tijanica 6\n - Posadjeno: 11/11/2002\n - Azurirano: 12/01/2026"
+      },
+      "id": 627
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "coordinates": [
+          20.420573,
+          44.818605
+        ],
+        "type": "Point"
+      },
+      "properties": {
+        "_umap_options": {
+          "color": "Blue",
+          "iconClass": "Circle"
+        },
+        "name": "628",
+        "description": "Akcija zalivanja:\n - Voda ili kisa: 11/29/2026\n - Prijavljeno kao omiljeno: 0\n - Broj zalivanja u 7 dana: 5\n - Ukupan broj zalivanja: 0\n\nOsnovne informacije:\n - Vrsta: sibirski brest\n - Stanje: Ok\n - Debljina (cm): 40\n - Najbliza adresa: Aleksandra Tijanica 6\n - Posadjeno: 11/11/2002\n - Azurirano: 12/01/2026"
+      },
+      "id": 628
     }
   ]
 }
